@@ -1,0 +1,34 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Data snapshots and model artefacts
+data/raw/
+data/processed/
+*.parquet
+*.pkl
+*.joblib
+*.h5
+artifacts/
+models/
+
+# Experiment tracking
+mlruns/
+mlflow.db
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
