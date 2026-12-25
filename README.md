@@ -1,5 +1,8 @@
 # Production ML Engineering (deferred)
 
+
+Portfolio context: see the [AI-XPS Portfolio Capability Map](https://github.com/ai-xps/ai-engineering-bridge/blob/main/PORTFOLIO_CAPABILITY_MAP.md) for this repository's role, related engineering capabilities, reviewer evidence and current claim boundaries.
+
 **Status: scoped and deliberately deferred.** This folder upgrades the previous Advanced Predictive Modelling and MLOps outline. It is a future flagship, not an instruction to start. Keep the current Healthcare Intelligence Platform sequence ahead of it unless it is explicitly reprioritised. No model has been trained, deployed or validated by creating this specification.
 
 Purpose: demonstrate one complete, reproducible supervised-learning lifecycle on public or synthetic tabular data — problem framing, data contracts, baselines, evaluation, registry, inference, monitoring and human-reviewed retraining. Not a second AI platform. Not for real-world decisions.
